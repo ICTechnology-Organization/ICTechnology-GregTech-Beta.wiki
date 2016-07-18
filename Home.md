@@ -2,6 +2,8 @@
 
 ## Notice
 <P>
+ 5. Create 
+<P>
  4. Create MagnetiteOre and CassiteriteOre and BauxiteOre (ICTech Hardcore) (2016/7/18)
 <P>
  3. Create LigniteOre and TetrahedriteOre (ICTech Hardcore) (2016/7/17)
