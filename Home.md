@@ -2,6 +2,8 @@
 
 ## Notice
 <P>
+ 6. Create 18 Ore (ICTech Hardcore) (2016/7/18)
+<P>
  5. Create CoalOre and GoldOre and QuartzOre and NaquadahOre and SaltsOre (ICTech Hardcore) (2016/7/18)
 <P>
  4. Create MagnetiteOre and CassiteriteOre and BauxiteOre (ICTech Hardcore) (2016/7/18)
