@@ -2,13 +2,13 @@
 
 ## Notice
 <P>
- 5. Create 
+ 5. Create CoalOre and GoldOre and QuartzOre and NaquadahOre and SaltsOre (ICTech Hardcore) (2016/7/18)
 <P>
  4. Create MagnetiteOre and CassiteriteOre and BauxiteOre (ICTech Hardcore) (2016/7/18)
 <P>
  3. Create LigniteOre and TetrahedriteOre (ICTech Hardcore) (2016/7/17)
 <P>
- 2. Now Create ICTechnology Hardcore(GregTech)Version (2016/7/17)
+ 2. Now Create ICTech Hardcore(GregTech)Version (2016/7/17)
 <P>
  1. Create ICTecnology Wiki! (2016/7/17)
 <P>
